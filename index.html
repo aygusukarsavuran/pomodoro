@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Flow | Premium Pomodoro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Using boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header class="app-header">
+            <h1>Focus Flow</h1>
+            <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme"><i class='bx bx-moon'></i></button>
+        </header>
+
+        <section class="timer-section">
+            <div class="mode-selector">
+                <button class="mode-btn active" data-mode="focus">Focus</button>
+                <button class="mode-btn" data-mode="short-break">Short Break</button>
+                <button class="mode-btn" data-mode="long-break">Long Break</button>
+            </div>
+
+            <div class="timer-display-container">
+                <svg class="timer-ring" width="260" height="260">
+                    <circle class="timer-ring-circle-bg" stroke="currentColor" stroke-width="8" fill="transparent" r="120" cx="130" cy="130"/>
+                    <circle class="timer-ring-circle" stroke="currentColor" stroke-width="8" fill="transparent" r="120" cx="130" cy="130"/>
+                </svg>
+                <div class="time-left" id="time-left">25:00</div>
+                <div class="timer-status" id="timer-status">Ready to Focus</div>
+            </div>
+
+            <div class="timer-controls">
+                <button id="start-pause-btn" class="primary-btn">Start</button>
+                <button id="reset-btn" class="secondary-btn"><i class='bx bx-refresh'></i></button>
+            </div>
+        </section>
+
+        <section class="tasks-section">
+            <h2>Current Tasks</h2>
+            <div class="task-input-group">
+                <input type="text" id="task-input" placeholder="What are you working on?">
+                <button id="add-task-btn" class="icon-btn-large"><i class='bx bx-plus'></i></button>
+            </div>
+            <ul id="task-list" class="task-list">
+                <!-- Tasks will be added here dynamically -->
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
